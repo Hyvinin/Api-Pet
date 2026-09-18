@@ -1,0 +1,6 @@
+@ApiPets_HostAddress = http://localhost:5278
+
+GET {{ApiPets_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

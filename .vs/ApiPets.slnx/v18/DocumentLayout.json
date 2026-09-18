@@ -1,0 +1,353 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\repositories\\adocaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\repositories\\adocaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\controllers\\adocaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\controllers\\adocaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\controllers\\pessoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\controllers\\pessoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\models\\adocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\models\\adocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\repositories\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\repositories\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|e89dca22-ead1-4dd2-b011-626b8cfa0a52MSSQL__/_localdb__MSSQLLocalDB/Pets/True/SqlTable/Create dbo.Pessoas.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\services\\pessoaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\services\\pessoaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Pets/True/SqlTable/dbo.Tipo.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\models\\tipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\models\\tipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Migrations\\20260911160443_m11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiPets\\Migrations\\20260911160443_m11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\repositories\\petrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\repositories\\petrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\services\\adocaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\services\\adocaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\services\\petservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\services\\petservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\migrations\\20260911175600_m2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\migrations\\20260911175600_m2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|c:\\users\\41963209885\\desktop\\terceir\u00E3o\\val\\apipets\\apipets\\migrations\\20260911165623_criabd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56580E0D-D934-29B3-62EA-9B3CB292CAAB}|ApiPets\\ApiPets.csproj|solutionrelative:apipets\\migrations\\20260911165623_criabd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create dbo.Pessoas.sql",
+              "DocumentMoniker": "e89dca22-ead1-4dd2-b011-626b8cfa0a52MSSQL__/_localdb__MSSQLLocalDB/Pets/True/SqlTable/Create dbo.Pessoas.sql",
+              "ToolTip": "e89dca22-ead1-4dd2-b011-626b8cfa0a52MSSQL__/_localdb__MSSQLLocalDB/Pets/True/SqlTable/Create dbo.Pessoas.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-09-17T10:29:18.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260911175600_m2.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Migrations\\20260911175600_m2.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Migrations\\20260911175600_m2.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Migrations\\20260911175600_m2.cs",
+              "RelativeToolTip": "ApiPets\\Migrations\\20260911175600_m2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T17:56:00.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dbo.Tipo.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Pets/True/SqlTable/dbo.Tipo.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Pets/True/SqlTable/dbo.Tipo.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-09-11T17:49:42.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260911165623_CriaBd.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Migrations\\20260911165623_CriaBd.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Migrations\\20260911165623_CriaBd.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Migrations\\20260911165623_CriaBd.cs",
+              "RelativeToolTip": "ApiPets\\Migrations\\20260911165623_CriaBd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T16:56:23.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Tipo.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Models\\Tipo.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Models\\Tipo.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Models\\Tipo.cs",
+              "RelativeToolTip": "ApiPets\\Models\\Tipo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T16:39:04.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260911160443_m11.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Migrations\\20260911160443_m11.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Migrations\\20260911160443_m11.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Migrations\\20260911160443_m11.cs",
+              "RelativeToolTip": "ApiPets\\Migrations\\20260911160443_m11.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T16:04:43.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pet.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Models\\Pet.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Models\\Pet.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Models\\Pet.cs",
+              "RelativeToolTip": "ApiPets\\Models\\Pet.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wBYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:21:05.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdocaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Repositories\\AdocaoRepository.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Repositories\\AdocaoRepository.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Repositories\\AdocaoRepository.cs",
+              "RelativeToolTip": "ApiPets\\Repositories\\AdocaoRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T13:06:23.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PetRepository.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Repositories\\PetRepository.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Repositories\\PetRepository.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Repositories\\PetRepository.cs",
+              "RelativeToolTip": "ApiPets\\Repositories\\PetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T12:52:35.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PessoaController.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Controllers\\PessoaController.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Controllers\\PessoaController.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Controllers\\PessoaController.cs",
+              "RelativeToolTip": "ApiPets\\Controllers\\PessoaController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA1wCUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T11:37:48.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiPets\\appsettings.json",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\appsettings.json",
+              "RelativeToolTip": "ApiPets\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-27T13:53:58.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Program.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Program.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Program.cs",
+              "RelativeToolTip": "ApiPets\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwv0EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T13:54:25.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Models\\Pessoa.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Models\\Pessoa.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Models\\Pessoa.cs",
+              "RelativeToolTip": "ApiPets\\Models\\Pessoa.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T11:33:31.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PetController.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Controllers\\PetController.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Controllers\\PetController.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Controllers\\PetController.cs",
+              "RelativeToolTip": "ApiPets\\Controllers\\PetController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:08:33.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Adocao.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Models\\Adocao.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Models\\Adocao.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Models\\Adocao.cs",
+              "RelativeToolTip": "ApiPets\\Models\\Adocao.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:39:09.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PessoaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Repositories\\PessoaRepository.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Repositories\\PessoaRepository.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Repositories\\PessoaRepository.cs",
+              "RelativeToolTip": "ApiPets\\Repositories\\PessoaRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwA8AAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T13:03:42.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdocaoController.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Controllers\\AdocaoController.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Controllers\\AdocaoController.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Controllers\\AdocaoController.cs",
+              "RelativeToolTip": "ApiPets\\Controllers\\AdocaoController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwB8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T12:11:28.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PessoaService.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Services\\PessoaService.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Services\\PessoaService.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Services\\PessoaService.cs",
+              "RelativeToolTip": "ApiPets\\Services\\PessoaService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T12:48:40.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdocaoService.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Services\\AdocaoService.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Services\\AdocaoService.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Services\\AdocaoService.cs",
+              "RelativeToolTip": "ApiPets\\Services\\AdocaoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T13:00:11.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ApiPets\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:31:15.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PetService.cs",
+              "DocumentMoniker": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Services\\PetService.cs",
+              "RelativeDocumentMoniker": "ApiPets\\Services\\PetService.cs",
+              "ToolTip": "C:\\Users\\41963209885\\Desktop\\terceir\u00E3o\\Val\\ApiPets\\ApiPets\\Services\\PetService.cs",
+              "RelativeToolTip": "ApiPets\\Services\\PetService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:17:09.094Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
