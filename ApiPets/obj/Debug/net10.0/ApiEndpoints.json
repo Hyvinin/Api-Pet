@@ -109,6 +109,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "ApiPets.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dados",
+        "Type": "ApiPets.Models.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ApiPets.Controllers.PessoaController",
     "Method": "GetPessoa",
     "RelativePath": "api/Pessoa",
@@ -246,9 +262,54 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "pet",
-        "Type": "ApiPets.Models.Pet",
-        "IsRequired": true
+        "Name": "Nome",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Especie",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Raca",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Porte",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Sexo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Idade",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Vacina",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Castrado",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Localiza\u00E7\u00E3o",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Foto",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": [

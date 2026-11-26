@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiPets")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74b92c119c3fd79e35fa4686f302437a3c179bd1")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiPets")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiPets")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

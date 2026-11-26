@@ -1,4 +1,5 @@
-﻿using ApiPets.Models;
+﻿using ApiPets.DTo;
+using ApiPets.Models;
 using ApiPets.Services;
 using Microsoft.AspNetCore.Mvc;
 
@@ -21,12 +22,21 @@ namespace ApiPets.Controllers
                 return pet is not null ? Ok(pet) : NotFound();
             }
 
+            
             [HttpPost]
-            public async Task<ActionResult<Pet>> PostPet(Pet pet)
+            [Consumes("multipart/form-data")]
+            public async Task<ActionResult<Pet>> PostPet(
+            [FromForm] PetCadastroDto dados)
             {
-                var petInserido = await petService.PostPet(pet);
-                return CreatedAtAction("GetPetById", new { id = pet.Id }, petInserido);
+             var petInserido = await petService.PostPet(dados);
+
+             return CreatedAtAction(
+                nameof(GetPetById),
+                new { id = petInserido.Id },
+                petInserido
+            );
             }
+
 
             [HttpPut("{id}")]
             public async Task<ActionResult> PutPet(Guid id, Pet pet)

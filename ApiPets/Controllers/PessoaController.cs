@@ -1,13 +1,16 @@
 ﻿using ApiPets.Models;
 using ApiPets.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ApiPets.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize] // Por padrão as solicitações requerem token
     public class PessoaController(PessoaService pessoaService) : ControllerBase
     {
+
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Pessoa>>> GetPessoa()
         {
@@ -25,7 +28,8 @@ namespace ApiPets.Controllers
         public async Task<ActionResult<Pessoa>> PostPessoa(Pessoa pessoa)
         {
             var pessoaInserido = await pessoaService.PostPessoa(pessoa);
-            return CreatedAtAction("GetPessoaById", new { id = pessoa.Id }, pessoaInserido);
+            return CreatedAtAction(nameof(GetPessoaById),new { id = pessoaInserido.Id },pessoaInserido
+);
         }
 
         [HttpPut("{id}")]

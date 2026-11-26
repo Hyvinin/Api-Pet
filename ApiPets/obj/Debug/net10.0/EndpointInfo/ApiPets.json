@@ -200,6 +200,38 @@
         }
       }
     },
+    "/api/Auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Pessoa": {
       "get": {
         "tags": [
@@ -430,19 +462,46 @@
         ],
         "requestBody": {
           "content": {
-            "application/json": {
+            "multipart/form-data": {
               "schema": {
-                "$ref": "#/components/schemas/Pet"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/Pet"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/Pet"
+                "type": "object",
+                "properties": {
+                  "Nome": {
+                    "type": "string"
+                  },
+                  "Especie": {
+                    "type": "string"
+                  },
+                  "Raca": {
+                    "type": "string"
+                  },
+                  "Porte": {
+                    "type": "string"
+                  },
+                  "Sexo": {
+                    "type": "string"
+                  },
+                  "Idade": {
+                    "pattern": "^-?(?:0|[1-9]\\d*)$",
+                    "type": [
+                      "integer",
+                      "string"
+                    ],
+                    "format": "int32"
+                  },
+                  "Vacina": {
+                    "type": "string"
+                  },
+                  "Castrado": {
+                    "type": "string"
+                  },
+                  "Localização": {
+                    "type": "string"
+                  },
+                  "Foto": {
+                    "$ref": "#/components/schemas/IFormFile"
+                  }
+                }
               }
             }
           },
@@ -578,6 +637,11 @@
   "components": {
     "schemas": {
       "Adocao": {
+        "required": [
+          "endereco",
+          "numero",
+          "cpf"
+        ],
         "type": "object",
         "properties": {
           "id": {
@@ -615,30 +679,6 @@
                 "$ref": "#/components/schemas/Pessoa"
               }
             ]
-          }
-        }
-      },
-      "Pessoa": {
-        "required": [
-          "nome",
-          "email",
-          "endereco",
-          "numero",
-          "senha"
-        ],
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string",
-            "format": "uuid"
-          },
-          "nome": {
-            "maxLength": 100,
-            "minLength": 3,
-            "type": "string"
-          },
-          "email": {
-            "type": "string"
           },
           "idade": {
             "maximum": 110,
@@ -658,6 +698,67 @@
           "numero": {
             "maxLength": 13,
             "minLength": 11,
+            "type": "string"
+          },
+          "cpf": {
+            "pattern": "^\\d{11}$",
+            "type": "string"
+          }
+        }
+      },
+      "FotoPet": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "url": {
+            "type": "string"
+          },
+          "petId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "IFormFile": {
+        "type": "string",
+        "format": "binary"
+      },
+      "LoginRequest": {
+        "required": [
+          "email",
+          "senha"
+        ],
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string"
+          },
+          "senha": {
+            "type": "string"
+          }
+        }
+      },
+      "Pessoa": {
+        "required": [
+          "nome",
+          "email",
+          "senha"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nome": {
+            "maxLength": 100,
+            "minLength": 3,
+            "type": "string"
+          },
+          "email": {
             "type": "string"
           },
           "senha": {
@@ -704,8 +805,11 @@
           "nome",
           "especie",
           "raca",
+          "porte",
           "sexo",
-          "idade"
+          "vacina",
+          "castrado",
+          "localização"
         ],
         "type": "object",
         "properties": {
@@ -728,18 +832,46 @@
             "minLength": 3,
             "type": "string"
           },
+          "porte": {
+            "maxLength": 20,
+            "minLength": 3,
+            "type": "string"
+          },
           "sexo": {
             "maxLength": 20,
             "minLength": 3,
             "type": "string"
           },
           "idade": {
+            "maximum": 110,
+            "minimum": 18,
             "pattern": "^-?(?:0|[1-9]\\d*)$",
             "type": [
               "integer",
               "string"
             ],
             "format": "int32"
+          },
+          "vacina": {
+            "maxLength": 100,
+            "minLength": 3,
+            "type": "string"
+          },
+          "castrado": {
+            "maxLength": 100,
+            "minLength": 3,
+            "type": "string"
+          },
+          "localização": {
+            "maxLength": 100,
+            "minLength": 3,
+            "type": "string"
+          },
+          "fotos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FotoPet"
+            }
           },
           "pessoa": {
             "oneOf": [
@@ -775,6 +907,9 @@
   "tags": [
     {
       "name": "Adocao"
+    },
+    {
+      "name": "Auth"
     },
     {
       "name": "Pessoa"

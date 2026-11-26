@@ -28,8 +28,40 @@ namespace ApiPets.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
+                    b.Property<string>("Bairro")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("CPF")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<DateTime>("DataAdocao")
                         .HasColumnType("datetime2");
+
+                    b.Property<string>("Endereco")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("Estado")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<int>("Idade")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Numero")
+                        .IsRequired()
+                        .HasMaxLength(13)
+                        .HasColumnType("nvarchar(13)");
+
+                    b.Property<string>("NumeroDaCasa")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<Guid>("PessoaId")
                         .HasColumnType("uniqueidentifier");
@@ -46,6 +78,26 @@ namespace ApiPets.Migrations
                     b.ToTable("Adocoes");
                 });
 
+            modelBuilder.Entity("ApiPets.Models.FotoPet", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("PetId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("Url")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("PetId");
+
+                    b.ToTable("Fotos");
+                });
+
             modelBuilder.Entity("ApiPets.Models.Pessoa", b =>
                 {
                     b.Property<Guid>("Id")
@@ -56,28 +108,15 @@ namespace ApiPets.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Endereco")
-                        .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("nvarchar(100)");
-
-                    b.Property<int>("Idade")
-                        .HasColumnType("int");
-
                     b.Property<string>("Nome")
                         .IsRequired()
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
 
-                    b.Property<string>("Numero")
-                        .IsRequired()
-                        .HasMaxLength(13)
-                        .HasColumnType("nvarchar(13)");
-
                     b.Property<string>("Senha")
                         .IsRequired()
-                        .HasMaxLength(50)
-                        .HasColumnType("nvarchar(50)");
+                        .HasMaxLength(8)
+                        .HasColumnType("nvarchar(8)");
 
                     b.Property<Guid>("TipoId")
                         .HasColumnType("uniqueidentifier");
@@ -95,6 +134,16 @@ namespace ApiPets.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
+                    b.Property<string>("Castrado")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("Descrição")
+                        .IsRequired()
+                        .HasMaxLength(600)
+                        .HasColumnType("nvarchar(600)");
+
                     b.Property<string>("Especie")
                         .IsRequired()
                         .HasMaxLength(20)
@@ -103,13 +152,23 @@ namespace ApiPets.Migrations
                     b.Property<int>("Idade")
                         .HasColumnType("int");
 
+                    b.Property<string>("Localização")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
                     b.Property<string>("Nome")
                         .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("nvarchar(100)");
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
 
                     b.Property<Guid?>("PessoaId")
                         .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("Porte")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
 
                     b.Property<string>("Raca")
                         .IsRequired()
@@ -117,6 +176,11 @@ namespace ApiPets.Migrations
                         .HasColumnType("nvarchar(20)");
 
                     b.Property<string>("Sexo")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("Vacina")
                         .IsRequired()
                         .HasMaxLength(20)
                         .HasColumnType("nvarchar(20)");
@@ -163,6 +227,17 @@ namespace ApiPets.Migrations
                     b.Navigation("Pet");
                 });
 
+            modelBuilder.Entity("ApiPets.Models.FotoPet", b =>
+                {
+                    b.HasOne("ApiPets.Models.Pet", "Pet")
+                        .WithMany("Fotos")
+                        .HasForeignKey("PetId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Pet");
+                });
+
             modelBuilder.Entity("ApiPets.Models.Pessoa", b =>
                 {
                     b.HasOne("ApiPets.Models.Tipo", "Tipo")
@@ -188,6 +263,11 @@ namespace ApiPets.Migrations
                     b.Navigation("Adocoes");
 
                     b.Navigation("Pets");
+                });
+
+            modelBuilder.Entity("ApiPets.Models.Pet", b =>
+                {
+                    b.Navigation("Fotos");
                 });
 #pragma warning restore 612, 618
         }
