@@ -1,4 +1,5 @@
-﻿using ApiPets.Data;
+﻿
+using ApiPets.Data;
 using ApiPets.Models;
 using Microsoft.EntityFrameworkCore;
 
@@ -14,7 +15,7 @@ namespace ApiPets.Repositories
                 .ToListAsync();
         }
 
-        public async Task<Adocao> GetAdocaoById(Guid id)
+        public async Task<Adocao?> GetAdocaoById(Guid id)
         {
             return await context.Adocoes
                 .Include(a => a.Pet)
@@ -45,7 +46,7 @@ namespace ApiPets.Repositories
             return adocao;
         }
 
-        public async Task<Adocao> Excluir(Guid id)
+        public async Task<Adocao?> Excluir(Guid id)
         {
             var adocao = await context.Adocoes.FindAsync(id);
 

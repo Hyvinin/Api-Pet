@@ -1,4 +1,4 @@
-﻿using ApiPets.Validations;
+﻿
 using System.ComponentModel.DataAnnotations;
 
 namespace ApiPets.Models
@@ -8,23 +8,25 @@ namespace ApiPets.Models
         public Guid Id { get; set; }
 
         [Required(ErrorMessage = "O nome completo é obrigatório.")]
-        [StringLength(100, MinimumLength = 3, ErrorMessage = "O nome deve ter entre 3 e 100 caracteres")]
-        public string Nome { get; set; }
+        [StringLength(100, MinimumLength = 3,
+            ErrorMessage = "O nome deve ter entre 3 e 100 caracteres.")]
+        public string Nome { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "O e-mail é obrigatório.")]
-        [EmailAddress(ErrorMessage = "Informe um e-mail válido")]
-        public string Email { get; set; }
+        [EmailAddress(ErrorMessage = "Informe um e-mail válido.")]
+        public string Email { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "A senha é obrigatória.")]
-        [StringLength(8, MinimumLength = 6, ErrorMessage = "A senha deve ter no mínimo 6 caracteres")]
-        public string Senha { get; set; }
-      
-        //Relação
+        [StringLength(100, MinimumLength = 8,
+            ErrorMessage = "A senha deve ter entre 8 e 100 caracteres.")]
+        public string Senha { get; set; } = string.Empty;
+
         public Guid TipoId { get; set; }
+
         public Tipo? Tipo { get; set; }
 
-        //Relação com o pet
         public ICollection<Pet>? Pets { get; set; } = new List<Pet>();
+
         public ICollection<Adocao>? Adocoes { get; set; } = new List<Adocao>();
     }
 }

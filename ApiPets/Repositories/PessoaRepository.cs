@@ -1,4 +1,5 @@
-﻿using ApiPets.Data;
+﻿
+using ApiPets.Data;
 using ApiPets.Models;
 using Microsoft.EntityFrameworkCore;
 
@@ -8,17 +9,37 @@ namespace ApiPets.Repositories
     {
         public async Task<IEnumerable<Pessoa>> GetPessoa()
         {
-            return await context.Pessoas.Include(a => a.Pets).Include(a => a.Adocoes).ToListAsync();
+            return await context.Pessoas
+                .Include(p => p.Pets)
+                .Include(p => p.Adocoes)
+                .ToListAsync();
         }
 
-        public async Task<Pessoa> GetPessoaById(Guid id)
+        public async Task<Pessoa?> GetPessoaById(Guid id)
         {
-            return await context.Pessoas.Include(a => a.Pets).Include(a => a.Adocoes).AsNoTracking().FirstOrDefaultAsync(a => a.Id == id);
+            return await context.Pessoas
+                .Include(p => p.Pets)
+                .Include(p => p.Adocoes)
+                .AsNoTracking()
+                .FirstOrDefaultAsync(p => p.Id == id);
         }
 
-        public async Task<bool> EmailExistente(string email)
+        public async Task<bool> EmailExistente(string email, Guid? ignorarId = null)
         {
-            return await context.Pessoas.AnyAsync(a => a.Email == email);
+            return await context.Pessoas.AnyAsync(p =>
+                p.Email == email &&
+                (!ignorarId.HasValue || p.Id != ignorarId.Value));
+        }
+
+        public async Task<Guid> GetTipoUsuarioId()
+        {
+            var tipo = await context.Set<Tipo>()
+                .FirstOrDefaultAsync(t => t.NomeTipo == "Usuário");
+
+            if (tipo is null)
+                throw new Exception("O tipo Usuário não foi encontrado.");
+
+            return tipo.Id;
         }
 
         public async Task<Pessoa> Adicionar(Pessoa pessoa)
@@ -29,15 +50,23 @@ namespace ApiPets.Repositories
             return pessoa;
         }
 
-        public async Task<Pessoa> Atualizar(Pessoa pessoa)
+        public async Task<Pessoa?> Atualizar(Pessoa pessoa)
         {
-            context.Entry(pessoa).State = EntityState.Modified;
+            var pessoaExistente = await context.Pessoas
+                .FirstOrDefaultAsync(p => p.Id == pessoa.Id);
+
+            if (pessoaExistente is null)
+                return null;
+
+            pessoaExistente.Nome = pessoa.Nome;
+            pessoaExistente.Email = pessoa.Email;
+
             await context.SaveChangesAsync();
 
-            return pessoa;
+            return pessoaExistente;
         }
 
-        public async Task<Pessoa> Excluir(Guid id)
+        public async Task<Pessoa?> Excluir(Guid id)
         {
             var pessoa = await context.Pessoas.FindAsync(id);
 
